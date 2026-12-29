@@ -1,0 +1,114 @@
+[
+  {
+    "stream": {
+      "app": "notifications-function",
+      "container": "function",
+      "detected_level": "info",
+      "instance": "fcg/notifications-function-846ff6b5b7-tn78j:function",
+      "job": "loki.source.kubernetes.pods",
+      "namespace": "fcg",
+      "pod": "notifications-function-846ff6b5b7-tn78j",
+      "service_name": "notifications-function"
+    },
+    "values": [
+      [
+        "1797864285634932034",
+        "info: Function.PaymentProcessed[2]\n"
+      ],
+      [
+        "1797864285634868208",
+        "info: Function.PaymentProcessed.User[0]\n"
+      ],
+      [
+        "1797864285634825474",
+        "info: Function.PaymentProcessed.User[0]\n"
+      ],
+      [
+        "1797864285580692961",
+        "info: Function.PaymentProcessed[1]\n"
+      ],
+      [
+        "1797864280216780230",
+        "info: Function.UserCreated[2]\n"
+      ],
+      [
+        "1797864280158121924",
+        "info: Function.UserCreated.User[0]\n"
+      ],
+      [
+        "1797864280157228361",
+        "info: Function.UserCreated.User[0]\n"
+      ],
+      [
+        "1797864279707016114",
+        "info: Function.UserCreated[1]\n"
+      ]
+    ]
+  },
+  {
+    "stream": {
+      "app": "notifications-function",
+      "container": "function",
+      "detected_level": "unknown",
+      "instance": "fcg/notifications-function-846ff6b5b7-tn78j:function",
+      "job": "loki.source.kubernetes.pods",
+      "namespace": "fcg",
+      "pod": "notifications-function-846ff6b5b7-tn78j",
+      "service_name": "notifications-function"
+    },
+    "values": [
+      [
+        "1797864285634936010",
+        "      Executed 'Functions.PaymentProcessed' (Succeeded, Id=9f052a72-606d-4da6-8b7a-59e05e91a1c3, Duration=58ms)\n"
+      ],
+      [
+        "1797864285634914297",
+        "        Pedido: 01a2990f-d6e1-7900-b87f-388b43c8b40a\n"
+      ],
+      [
+        "1797864285634880797",
+        "      Para:    teste.131ccc98-3@fcg.local\n"
+      ],
+      [
+        "1797864285634873135",
+        "      ===================== E-MAIL ENVIADO (simulado) =====================\n"
+      ],
+      [
+        "1797864285634859485",
+        "      PaymentProcessedEvent recebido (MessageId 01000000-4f79-6fa1-d4b3-08df5f70f44d, ConversationId 01000000-7c10-c5df-8734-08df5f70f280) do pedido 01a2990f-d6e1-7900-b87f-388b43c8b40a: Approved.\n"
+      ],
+      [
+        "1797864285580728263",
+        "      Executing 'Functions.PaymentProcessed' (Reason='RabbitMQ message detected from queue: notifications-fn.payment-processed at 12/21/2026 14:44:45', Id=9f052a72-606d-4da6-8b7a-59e05e91a1c3)\n"
+      ],
+      [
+        "1797864280216876785",
+        "      Executed 'Functions.UserCreated' (Succeeded, Id=3aa5ada8-c236-4af5-bc26-7f3b9b88b28d, Duration=638ms)\n"
+      ],
+      [
+        "1797864280158183266",
+        "      Para:    teste.131ccc98-3@fcg.local\n"
+      ],
+      [
+        "1797864280158173772",
+        "      ===================== E-MAIL ENVIADO (simulado) =====================\n"
+      ],
+      [
+        "1797864280157269212",
+        "      UserCreatedEvent recebido (MessageId 01000000-e895-cbac-9d53-08df5f70ec72, ConversationId 01000000-e895-cbac-99c5-08df5f70ec7d) para o usuário 01a2990f-ae58-7a9f-add2-c9f556a2dea5.\n"
+      ],
+      [
+        "1797864279707102864",
+        "      Executing 'Functions.UserCreated' (Reason='RabbitMQ message detected from queue: notifications-fn.user-created at 12/21/2026 14:44:39', Id=3aa5ada8-c236-4af5-bc26-7f3b9b88b28d)\n"
+      ],
+      [
+        "1797864279468767099",
+        "      Host.Functions.UserCreated\n"
+      ],
+      [
+        "1797864279468761911",
+        "      Host.Functions.PaymentProcessed\n"
+      ]
+    ]
+  }
+]

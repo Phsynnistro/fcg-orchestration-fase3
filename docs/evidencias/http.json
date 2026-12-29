@@ -1,0 +1,212 @@
+{
+  "inicio": "2026-12-21T14:44:22.799Z",
+  "base": "http://127.0.0.1:8000",
+  "email": "teste.131ccc98-3@fcg.local",
+  "chamadas": [
+    {
+      "hora": "2026-12-21T14:44:25.088Z",
+      "method": "GET",
+      "path": "/api/games?pageSize=50",
+      "status": 200,
+      "kong": "603f4e7fd2c3a76db38b4c2497c5cf00",
+      "ms": "139"
+    },
+    {
+      "hora": "2026-12-21T14:44:27.195Z",
+      "method": "GET",
+      "path": "/metrics",
+      "status": 404,
+      "kong": "7ac79f263a06727dc5569c3de6f71476",
+      "ms": null
+    },
+    {
+      "hora": "2026-12-21T14:44:29.300Z",
+      "method": "GET",
+      "path": "/api/users/me",
+      "status": 401,
+      "kong": "6e6bbe1af3e09630972252646543a064",
+      "ms": null
+    },
+    {
+      "hora": "2026-12-21T14:44:32.444Z",
+      "method": "POST",
+      "path": "/api/users",
+      "status": 201,
+      "kong": "20e86d455b1d7f3a13ec234f3639f71b",
+      "ms": "1022"
+    },
+    {
+      "hora": "2026-12-21T14:44:34.877Z",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 200,
+      "kong": "18b0f0393b7fc5576f357944602f7e20",
+      "ms": "319"
+    },
+    {
+      "hora": "2026-12-21T14:44:37.106Z",
+      "method": "GET",
+      "path": "/api/users/me",
+      "status": 200,
+      "kong": "581e884a0fc25b2db950064499daff3a",
+      "ms": "123"
+    },
+    {
+      "hora": "2026-12-21T14:44:39.669Z",
+      "method": "PUT",
+      "path": "/api/games/01a2990d-6678-7769-8f2c-f8530781c06c/reviews/me",
+      "status": 403,
+      "kong": "9f29a548b66021019370f90dc103e076",
+      "ms": "457"
+    },
+    {
+      "hora": "2026-12-21T14:44:42.350Z",
+      "method": "POST",
+      "path": "/api/orders",
+      "status": 202,
+      "kong": "449a8b7410b2b11e4aa4f54fa4d9d973",
+      "ms": "575"
+    },
+    {
+      "hora": "2026-12-21T14:44:43.949Z",
+      "method": "GET",
+      "path": "/api/orders/01a2990f-d6e1-7900-b87f-388b43c8b40a",
+      "status": 200,
+      "kong": "e375590cfd2f42743c9fa9745d3df932",
+      "ms": "92"
+    },
+    {
+      "hora": "2026-12-21T14:44:45.460Z",
+      "method": "GET",
+      "path": "/api/orders/01a2990f-d6e1-7900-b87f-388b43c8b40a",
+      "status": 200,
+      "kong": "3836b47101f6453243350e29a6a1720c",
+      "ms": "6"
+    },
+    {
+      "hora": "2026-12-21T14:44:46.973Z",
+      "method": "GET",
+      "path": "/api/orders/01a2990f-d6e1-7900-b87f-388b43c8b40a",
+      "status": 200,
+      "kong": "f4d6dc62da57600d0ce5127114bf4a28",
+      "ms": "6"
+    },
+    {
+      "hora": "2026-12-21T14:44:47.521Z",
+      "method": "GET",
+      "path": "/api/payments/orders/01a2990f-d6e1-7900-b87f-388b43c8b40a",
+      "status": 200,
+      "kong": "4dee88563c8ad40fd3514b3444be913d",
+      "ms": "522"
+    },
+    {
+      "hora": "2026-12-21T14:44:47.557Z",
+      "method": "GET",
+      "path": "/api/library",
+      "status": 200,
+      "kong": "3675df471fd136404af841444e25d001",
+      "ms": "31"
+    },
+    {
+      "hora": "2026-12-21T14:44:48.057Z",
+      "method": "POST",
+      "path": "/api/orders",
+      "status": 409,
+      "kong": "3aacc70872566c52777e4a55f25d1a19",
+      "ms": "494"
+    },
+    {
+      "hora": "2026-12-21T14:44:48.369Z",
+      "method": "GET",
+      "path": "/api/games/01a2990d-6678-7769-8f2c-f8530781c06c/reviews/summary",
+      "status": 200,
+      "kong": "5b50fc17b92dbb08ae544e22b36e8462",
+      "ms": "308"
+    },
+    {
+      "hora": "2026-12-21T14:44:48.649Z",
+      "method": "PUT",
+      "path": "/api/games/01a2990d-6678-7769-8f2c-f8530781c06c/reviews/me",
+      "status": 201,
+      "kong": "ec5f3539eb26ad64e4b9b804bac09826",
+      "ms": "274"
+    },
+    {
+      "hora": "2026-12-21T14:44:48.676Z",
+      "method": "GET",
+      "path": "/api/games/01a2990d-6678-7769-8f2c-f8530781c06c/reviews/summary",
+      "status": 200,
+      "kong": "c8ef163668a554664c49841d6819bc7e",
+      "ms": "22"
+    },
+    {
+      "hora": "2026-12-21T14:44:48.741Z",
+      "method": "GET",
+      "path": "/api/games/01a2990d-6678-7769-8f2c-f8530781c06c/reviews/summary",
+      "status": 200,
+      "kong": "36efbf3d10462e67d9c73366bff21d7d",
+      "ms": "61"
+    },
+    {
+      "hora": "2026-12-21T14:44:48.879Z",
+      "method": "PUT",
+      "path": "/api/games/01a2990d-6678-7769-8f2c-f8530781c06c/reviews/me",
+      "status": 200,
+      "kong": "1e067667e0b97d2b291d9c7563a0015c",
+      "ms": "133"
+    },
+    {
+      "hora": "2026-12-21T14:44:49.239Z",
+      "method": "GET",
+      "path": "/api/games/01a2990d-6678-7769-8f2c-f8530781c06c/reviews/summary",
+      "status": 200,
+      "kong": "f61bac0b3de32c0cee67e86b2e26196b",
+      "ms": "356"
+    }
+  ],
+  "jogo": {
+    "id": "01a2990d-6678-7769-8f2c-f8530781c06c",
+    "titulo": "Pixel Quest",
+    "preco": 19.9
+  },
+  "pedido": "01a2990f-d6e1-7900-b87f-388b43c8b40a",
+  "pagamento": "Approved",
+  "antes": {
+    "gameId": "01a2990d-6678-7769-8f2c-f8530781c06c",
+    "totalReviews": 0,
+    "averageRating": 0,
+    "distribution": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    }
+  },
+  "criada": {
+    "gameId": "01a2990d-6678-7769-8f2c-f8530781c06c",
+    "totalReviews": 1,
+    "averageRating": 5,
+    "distribution": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 1
+    }
+  },
+  "avaliacao": "01a2990f-f0f3-752d-ae60-aa191582bf66",
+  "editada": {
+    "gameId": "01a2990d-6678-7769-8f2c-f8530781c06c",
+    "totalReviews": 1,
+    "averageRating": 4,
+    "distribution": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 0
+    }
+  },
+  "fim": "2026-12-21T14:44:49.241Z"
+}

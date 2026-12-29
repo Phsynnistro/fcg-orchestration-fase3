@@ -1,0 +1,23 @@
+HTTP 200
+HTTP 401
+200 GET /api/games?pageSize=50 (139 ms no serviço)
+404 GET /metrics (Kong, sem upstream)
+401 GET /api/users/me (Kong, sem upstream)
+201 POST /api/users (1022 ms no serviço)
+200 POST /api/auth/login (319 ms no serviço)
+200 GET /api/users/me (123 ms no serviço)
+403 PUT /api/games/01a2990d-6678-7769-8f2c-f8530781c06c/reviews/me (457 ms no serviço)
+202 POST /api/orders (575 ms no serviço)
+200 GET /api/orders/01a2990f-d6e1-7900-b87f-388b43c8b40a (92 ms no serviço)
+200 GET /api/orders/01a2990f-d6e1-7900-b87f-388b43c8b40a (6 ms no serviço)
+200 GET /api/orders/01a2990f-d6e1-7900-b87f-388b43c8b40a (6 ms no serviço)
+200 GET /api/payments/orders/01a2990f-d6e1-7900-b87f-388b43c8b40a (522 ms no serviço)
+200 GET /api/library (31 ms no serviço)
+409 POST /api/orders (494 ms no serviço)
+200 GET /api/games/01a2990d-6678-7769-8f2c-f8530781c06c/reviews/summary (308 ms no serviço)
+201 PUT /api/games/01a2990d-6678-7769-8f2c-f8530781c06c/reviews/me (274 ms no serviço)
+200 GET /api/games/01a2990d-6678-7769-8f2c-f8530781c06c/reviews/summary (22 ms no serviço)
+200 GET /api/games/01a2990d-6678-7769-8f2c-f8530781c06c/reviews/summary (61 ms no serviço)
+200 PUT /api/games/01a2990d-6678-7769-8f2c-f8530781c06c/reviews/me (133 ms no serviço)
+200 GET /api/games/01a2990d-6678-7769-8f2c-f8530781c06c/reviews/summary (356 ms no serviço)
+OK | Pedido 01a2990f-d6e1-7900-b87f-388b43c8b40a aprovado | Pixel Quest | nota 5 → 4 | teste.131ccc98-3@fcg.local

@@ -1,0 +1,15 @@
+FIAP Cloud Games • Tech Challenge da Fase 3
+Documentação pública de apoio à avaliação
+
+Guia da edição de entrega e execução original do vídeo
+https://github.com/Phsynnistro/fcg-orchestration-fase3/tree/entrega-fase3-fiap#readme
+https://github.com/Phsynnistro/fcg-orchestration/actions/runs/50824558568
+
+Código-fonte
+https://github.com/Phsynnistro/fcg-orchestration-fase3/tree/entrega-fase3-fiap
+https://github.com/Phsynnistro/fcg-users-api-fase3/tree/entrega-fase3-fiap
+https://github.com/Phsynnistro/fcg-catalog-api-fase3/tree/entrega-fase3-fiap
+https://github.com/Phsynnistro/fcg-payments-api-fase3/tree/entrega-fase3-fiap
+https://github.com/Phsynnistro/fcg-notifications-function-fase3/tree/entrega-fase3-fiap
+
+A identificação acadêmica e o link do vídeo constam no relatório destinado ao portal da FIAP.

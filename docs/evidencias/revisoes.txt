@@ -1,0 +1,5 @@
+fcg-catalog-api 12a6b0b8628928e29f7bdf3bf78a1101cf266957
+fcg-notifications-function c313d7bc79b1f8b3030d3c73438c32d4d86b2f4f
+fcg-orchestration 8f0b17e3c0bb6631375c91f208fa0a0bfd22171e
+fcg-payments-api e221e0cb3632317b527e082e56a0a6ec948844dd
+fcg-users-api 34f1a629cd334483957a2e91ee43e7514a45c994

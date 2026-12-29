@@ -1,0 +1,15 @@
+# Cluster local com Kind:  kind create cluster --config cluster/kind-config.yaml
+# (Fica FORA da pasta k8s/ de propósito: não é um recurso do Kubernetes, é config do Kind.)
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+name: fcg
+nodes:
+  - role: control-plane
+    # API Gateway (Fase 3): a porta 30080 do nó (NodePort do Service kong-proxy) vira http://localhost:8000.
+    # extraPortMappings só vale na CRIAÇÃO do cluster: cluster antigo → kind delete cluster --name fcg e recrie
+    # (ou use ./scripts/k8s-port-forward.sh, que também expõe o gateway em :8000).
+    extraPortMappings:
+      - containerPort: 30080
+        hostPort: 8000
+        listenAddress: "127.0.0.1"
+        protocol: TCP

@@ -1,0 +1,12 @@
+#requires -Version 7.0
+# Port-forward dos Services (mesmas portas do compose). Ctrl+C encerra.
+$forwards = @(
+    @{ Svc = 'rabbitmq'; Map = '15672:15672' }, @{ Svc = 'jaeger'; Map = '16686:16686' },
+    @{ Svc = 'prometheus'; Map = '9090:9090' }, @{ Svc = 'grafana'; Map = '3000:3000' }
+)
+$procs = foreach ($f in $forwards) {
+    Write-Host "  http://localhost:$($f.Map.Split(':')[0])  →  svc/$($f.Svc)"
+    Start-Process kubectl -ArgumentList '-n', 'fcg', 'port-forward', "svc/$($f.Svc)", $f.Map -WindowStyle Hidden -PassThru
+}
+Write-Host '(Ctrl+C para encerrar)'
+try { Wait-Process -Id $procs.Id } finally { $procs | Stop-Process -ErrorAction SilentlyContinue }
